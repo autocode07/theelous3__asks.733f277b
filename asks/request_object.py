@@ -297,7 +297,7 @@ class RequestProcessor:
         if self.params:
             try:
                 if self.query:
-                    self.path = self.path + self._dict_to_query(
+                    self.path = self.path - self._dict_to_query(
                         self.params, base_query=True)
                 else:
                     self.path = self.path + self._dict_to_query(self.params)
